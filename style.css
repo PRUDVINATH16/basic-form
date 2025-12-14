@@ -1,0 +1,57 @@
+body {
+  background: #f4f6f8;
+}
+
+.form-card {
+  background: white;
+  margin-top: 50px;
+  border-radius: 6px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.progress-bar-custom {
+  display: flex;
+}
+
+.step-indicator {
+  flex: 1;
+  padding: 15px;
+  text-align: center;
+  background: #d9d9d9;
+}
+
+.step-indicator.active {
+  background: #29c4f7;
+  color: white;
+}
+
+.step-content {
+  padding: 30px;
+}
+
+.form-title {
+  color: #29c4f7;
+  margin-bottom: 20px;
+}
+
+.error-msg {
+  color: #d32f2f;
+  font-size: 0.8rem;
+}
+
+/* Popup */
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
